@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 160/183
+Completed: 161/183
 
 ## Solve History
 
@@ -165,4 +165,5 @@ Completed: 160/183
 # solved: 2026-11-26, medium, 30min, K Closest Points to Origin
 # solved: 2026-11-27, medium, 30min, Remove Nth Node From End of List
 # solved: 2026-11-27, hard, 60min, Basic Calculator
+# solved: 2026-11-30, medium, 45min, String Compression
 ```
