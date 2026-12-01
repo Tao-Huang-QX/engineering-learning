@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 161/183
+Completed: 162/183
 
 ## Solve History
 
@@ -166,4 +166,5 @@ Completed: 161/183
 # solved: 2026-11-27, medium, 30min, Remove Nth Node From End of List
 # solved: 2026-11-27, hard, 60min, Basic Calculator
 # solved: 2026-11-30, medium, 45min, String Compression
+# solved: 2026-12-01, medium, 25min, Replace Words
 ```
