@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 162/183
+Completed: 163/183
 
 ## Solve History
 
@@ -167,4 +167,5 @@ Completed: 162/183
 # solved: 2026-11-27, hard, 60min, Basic Calculator
 # solved: 2026-11-30, medium, 45min, String Compression
 # solved: 2026-12-01, medium, 25min, Replace Words
+# solved: 2026-12-02, medium, 25min, Generate Parentheses
 ```
