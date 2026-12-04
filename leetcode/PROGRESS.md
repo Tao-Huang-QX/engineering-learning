@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 164/183
+Completed: 165/183
 
 ## Solve History
 
@@ -169,4 +169,5 @@ Completed: 164/183
 # solved: 2026-12-01, medium, 25min, Replace Words
 # solved: 2026-12-02, medium, 25min, Generate Parentheses
 # solved: 2026-12-03, medium, 30min, Koko Eating Bananas
+# solved: 2026-12-04, medium, 45min, Single Number III
 ```
