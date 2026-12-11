@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 166/183
+Completed: 167/183
 
 ## Solve History
 
@@ -171,4 +171,5 @@ Completed: 166/183
 # solved: 2026-12-03, medium, 30min, Koko Eating Bananas
 # solved: 2026-12-04, medium, 45min, Single Number III
 # solved: 2026-12-10, hard, 60min, Regular Expression Matching
+# solved: 2026-12-11, medium, 45min, Reorganize String
 ```
