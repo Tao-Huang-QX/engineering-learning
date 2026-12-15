@@ -56,13 +56,13 @@ def find_min_arrows(points: list[list[int]]) -> int:
     """
     points.sort()
     result = 1
-    reach = points[0][1] # right edge of the current overlap group
+    reach = points[0][1]  # right edge of the current overlap group
 
     for s, e in points[1:]:
-        if s > reach: # escape the group
+        if s > reach:  # escape the group
             result += 1
             reach = e
-        else: # still inside: shrink the shared overlap
+        else:  # still inside: shrink the shared overlap
             reach = min(reach, e)
 
     return result
