@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 169/183
+Completed: 170/183
 
 ## Solve History
 
@@ -174,4 +174,5 @@ Completed: 169/183
 # solved: 2026-12-11, medium, 45min, Reorganize String
 # solved: 2026-12-14, medium, 30min, Minimum Number of Arrows to Burst Balloons
 # solved: 2026-12-15, medium, 30min, Reverse Integer
+# solved: 2026-12-16, easy, 15min, Fizz Buzz
 ```
