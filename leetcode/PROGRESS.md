@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 170/183
+Completed: 171/183
 
 ## Solve History
 
@@ -175,4 +175,5 @@ Completed: 170/183
 # solved: 2026-12-14, medium, 30min, Minimum Number of Arrows to Burst Balloons
 # solved: 2026-12-15, medium, 30min, Reverse Integer
 # solved: 2026-12-16, easy, 15min, Fizz Buzz
+# solved: 2026-12-21, medium, 35min, Find All Duplicates in an Array
 ```
