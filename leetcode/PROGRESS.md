@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 172/183
+Completed: 174/183
 
 ## Solve History
 
@@ -177,4 +177,6 @@ Completed: 172/183
 # solved: 2026-12-16, easy, 15min, Fizz Buzz
 # solved: 2026-12-21, medium, 35min, Find All Duplicates in an Array
 # solved: 2026-12-22, easy, 15min, Range Sum Query - Immutable 
+# solved: 2026-12-23, medium, 30min, Fruit Into Baskets
+# solved: 2026-12-23, medium, 30min, Remove Duplicates from Sorted Array II
 ```
