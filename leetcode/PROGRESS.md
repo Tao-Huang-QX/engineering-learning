@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 175/183
+Completed: 176/183
 
 ## Solve History
 
@@ -180,4 +180,5 @@ Completed: 175/183
 # solved: 2026-12-23, medium, 30min, Fruit Into Baskets
 # solved: 2026-12-23, medium, 30min, Remove Duplicates from Sorted Array II
 # solved: 2026-12-24, medium, 35min, Rotate Image
+# solved: 2026-12-25, medium, 20min, Binary Tree Zigzag Level Order Traversal
 ```
