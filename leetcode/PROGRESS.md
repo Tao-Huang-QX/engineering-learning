@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 176/183
+Completed: 177/183
 
 ## Solve History
 
@@ -176,9 +176,10 @@ Completed: 176/183
 # solved: 2026-12-15, medium, 30min, Reverse Integer
 # solved: 2026-12-16, easy, 15min, Fizz Buzz
 # solved: 2026-12-21, medium, 35min, Find All Duplicates in an Array
-# solved: 2026-12-22, easy, 15min, Range Sum Query - Immutable 
+# solved: 2026-12-22, easy, 15min, Range Sum Query - Immutable
 # solved: 2026-12-23, medium, 30min, Fruit Into Baskets
 # solved: 2026-12-23, medium, 30min, Remove Duplicates from Sorted Array II
 # solved: 2026-12-24, medium, 35min, Rotate Image
 # solved: 2026-12-25, medium, 20min, Binary Tree Zigzag Level Order Traversal
+# solved: 2026-12-30, medium, 45min, Min Cost to Connect All Points
 ```
