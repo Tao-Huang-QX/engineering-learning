@@ -1,6 +1,6 @@
 # LeetCode Progress
 
-Completed: 177/183
+Completed: 178/183
 
 ## Solve History
 
@@ -182,4 +182,5 @@ Completed: 177/183
 # solved: 2026-12-24, medium, 35min, Rotate Image
 # solved: 2026-12-25, medium, 20min, Binary Tree Zigzag Level Order Traversal
 # solved: 2026-12-30, medium, 45min, Min Cost to Connect All Points
+# solved: 2026-12-31, hard, 45min, First Missing Positive
 ```
